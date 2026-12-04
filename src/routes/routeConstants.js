@@ -36,5 +36,6 @@ export const ROUTES = {
   SUPERADMIN_SETTINGS: "/superadmin/settings",
   SUPERADMIN_PROFILE: "/superadmin/profile",
   SUPERADMIN_HELP: "/superadmin/help",
+  SUPERADMIN_FEEDBACK: "/superadmin/feedback",
   NOT_FOUND: "*",
 };

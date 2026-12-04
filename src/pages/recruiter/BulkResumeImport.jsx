@@ -5,6 +5,7 @@ import supabase from "@/lib/supabaseClient";
 import { hashResumeFile, openCandidateResume, uploadCandidateResume, validateResumeFile } from "@/lib/candidateResumes";
 
 const MAX_FILES = 50;
+const wait = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
 const EMPTY_FIELDS = { first_name: "", last_name: "", email: "", phone: "", location: "", current_title: "", current_company: "", years_experience: "", skills: [], professional_summary: "", additional_details: "" };
 const FIELD_LABELS = [["first_name", "First name"], ["last_name", "Last name"], ["email", "Email"], ["phone", "Phone"], ["location", "Location"], ["current_title", "Current title"], ["current_company", "Current company"], ["years_experience", "Years experience"]];
 
@@ -34,6 +35,7 @@ export default function BulkResumeImport({ isOpen, onClose, organizationId, user
     }));
     setRows((current) => [...current, ...batch]);
     const seenHashes = new Set(candidates.map((candidate) => candidate.resume_sha256).filter(Boolean));
+    let groqRateLimit = null;
 
     for (const row of batch) {
       updateRow(row.id, { state: "processing", message: "Checking file and uploading resume…" });
@@ -70,12 +72,36 @@ export default function BulkResumeImport({ isOpen, onClose, organizationId, user
           if (!text.trim() && !images.length) parseNote = "No readable text or supported page images found. This may be a scanned PDF over three pages; enter details manually.";
           else {
             const { data: { session } } = await supabase.auth.getSession();
-            const parseResponse = await fetch("/api/parse-resume", {
-              method: "POST",
-              headers: { "Content-Type": "application/json", Authorization: `Bearer ${session?.access_token || ""}` },
-              body: JSON.stringify({ organizationId, resumePath, fileName: row.file.name, contentType: row.file.type, fileSha256, text, images, fallbackFields }),
-            });
-            const parsed = await parseResponse.json();
+            const reservedTokens = images.length ? 7000 : 6500;
+            const rateLimitWaits = [];
+            if (groqRateLimit?.remainingRequests != null && groqRateLimit.remainingRequests < 1) {
+              rateLimitWaits.push(groqRateLimit.resetRequestsSeconds);
+            }
+            if (groqRateLimit?.remainingTokens != null && groqRateLimit.remainingTokens < reservedTokens) {
+              rateLimitWaits.push(groqRateLimit.resetTokensSeconds);
+            }
+            if (rateLimitWaits.length) {
+              const seconds = Math.max(1, Math.ceil(Math.max(...rateLimitWaits.map((value) => value || 60))));
+              updateRow(row.id, { message: `Waiting ${seconds}s for Groq capacity before parsing this resume…` });
+              await wait(seconds * 1000);
+              groqRateLimit = null;
+            }
+            const requestBody = JSON.stringify({ organizationId, resumePath, fileName: row.file.name, contentType: row.file.type, fileSha256, text, images, fallbackFields });
+            let parsed;
+            let parseResponse;
+            for (let attempt = 0; attempt < 4; attempt += 1) {
+              parseResponse = await fetch("/api/parse-resume", {
+                method: "POST",
+                headers: { "Content-Type": "application/json", Authorization: `Bearer ${session?.access_token || ""}` },
+                body: requestBody,
+              });
+              parsed = await parseResponse.json();
+              if (parseResponse.status !== 429 || attempt === 3) break;
+              const seconds = Math.max(1, Math.ceil(Number(parsed.retryAfterSeconds) || 60));
+              updateRow(row.id, { message: `Groq is rate limited. Retrying in ${seconds}s…` });
+              await wait(seconds * 1000);
+            }
+            if (parseResponse.ok) groqRateLimit = parsed.rateLimit || null;
             runId = parsed.runId || null;
             if (!parseResponse.ok) throw new Error(parsed.error || "AI parsing failed.");
             fields = Object.fromEntries(Object.entries(parsed.fields).map(([key, value]) => [key, value || fields[key] || (key === "skills" ? [] : "")]));

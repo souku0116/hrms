@@ -207,11 +207,11 @@ export default async function handler(request, response) {
     const extracted = normalizeAndValidate(normalizeExtractionShape(expandCompactExtraction(generated.data, images.length > 0)), fallbackFields);
     extracted.processingMetadata = { provider: provider.name, model: generated.model, schemaVersion: "2.0", usage: generated.usage };
     await setRunStatus("REVIEW_REQUIRED", { extraction: extracted, model: generated.model, token_usage: generated.usage || {}, completed_at: new Date().toISOString() });
-    return send(response, 200, { ...uiFields(extracted), extracted, runId: run.id });
+    return send(response, 200, { ...uiFields(extracted), extracted, runId: run.id, rateLimit: generated.rateLimit });
   } catch (error) {
     const message = error.message || "Could not parse this resume. Retry or enter details manually.";
     await setRunStatus("FAILED", { error: message.slice(0, 1000), completed_at: new Date().toISOString() });
-    return send(response, error.status === 429 ? 429 : error.name === "AbortError" ? 504 : 502, { error: message, runId: run.id });
+    return send(response, error.status === 429 ? 429 : error.name === "AbortError" ? 504 : 502, { error: message, retryAfterSeconds: error.retryAfterSeconds, runId: run.id });
   } finally {
     clearTimeout(timeout);
   }
