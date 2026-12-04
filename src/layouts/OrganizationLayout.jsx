@@ -9,6 +9,7 @@ import {
   Users,
 } from "lucide-react";
 import Button from "@/components/ui/Button";
+import FeedbackReportButton from "@/components/common/FeedbackReportButton";
 import { useAuth } from "@/context/AuthContext";
 import { ROUTES } from "@/routes/routeConstants";
 
@@ -134,6 +135,7 @@ export default function OrganizationLayout() {
         </div>
       </header>
       <Outlet />
+      <FeedbackReportButton />
     </div>
   );
 }

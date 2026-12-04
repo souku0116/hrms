@@ -7,6 +7,7 @@ import {
   FileText,
   Settings,
   HelpCircle,
+  MessageSquareText,
   LogOut,
   X,
 } from "lucide-react";
@@ -40,6 +41,11 @@ export function SuperadminSidebar({ isOpen, onClose }) {
       label: "Audit Logs",
       icon: FileText,
       path: ROUTES.SUPERADMIN_AUDIT_LOGS,
+    },
+    {
+      label: "Feedback Reports",
+      icon: MessageSquareText,
+      path: ROUTES.SUPERADMIN_FEEDBACK,
     },
     {
       label: "Settings",

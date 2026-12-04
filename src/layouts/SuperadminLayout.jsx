@@ -3,6 +3,7 @@ import { Outlet, useLocation } from "react-router-dom";
 import { motion } from "framer-motion";
 import { SuperadminSidebar } from "@/components/superadmin/SuperadminSidebar";
 import { SuperadminHeader } from "@/components/superadmin/SuperadminHeader";
+import FeedbackReportButton from "@/components/common/FeedbackReportButton";
 import { pageTransition } from "@/animations/page";
 
 /** Superadmin application layout shell. */
@@ -43,6 +44,7 @@ export function SuperadminLayout() {
           </motion.div>
         </main>
       </div>
+      <FeedbackReportButton />
     </div>
   );
 }

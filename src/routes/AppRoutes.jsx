@@ -40,6 +40,7 @@ const AuditLogs = lazy(() => import("@/pages/superadmin/AuditLogs"));
 const SuperadminSettings = lazy(() => import("@/pages/superadmin/Settings"));
 const SuperadminProfile = lazy(() => import("@/pages/superadmin/Profile"));
 const SuperadminHelp = lazy(() => import("@/pages/superadmin/Help"));
+const SuperadminFeedbackReports = lazy(() => import("@/pages/superadmin/FeedbackReports"));
 const OrganizationSetup = lazy(() => import("@/pages/admin/OrganizationSetup"));
 const OrganizationMembers = lazy(() => import("@/pages/admin/Members"));
 const Requisitions = lazy(() => import("@/pages/recruiter/Requisitions"));
@@ -119,6 +120,7 @@ export default function AppRoutes() {
             <Route path={ROUTES.SUPERADMIN_SETTINGS} element={<SuperadminSettings />} />
             <Route path={ROUTES.SUPERADMIN_PROFILE} element={<SuperadminProfile />} />
             <Route path={ROUTES.SUPERADMIN_HELP} element={<SuperadminHelp />} />
+            <Route path={ROUTES.SUPERADMIN_FEEDBACK} element={<SuperadminFeedbackReports />} />
           </Route>
         </Route>
 
