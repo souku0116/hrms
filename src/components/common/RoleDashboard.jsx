@@ -14,7 +14,7 @@ export default function RoleDashboard({ role }) {
   return (
     <main className="mx-auto flex min-h-[70vh] w-full max-w-5xl items-center px-6 py-12">
       <section className="w-full rounded-2xl border border-border bg-surface p-8 shadow-sm md:p-12">
-        <p className="text-sm font-semibold uppercase tracking-wide text-primary">WorkSync</p>
+        <p className="text-sm font-semibold uppercase tracking-wide text-primary">EmptyFill</p>
         <h1 className="mt-3 text-3xl font-bold text-textPrimary">{roleLabels[role]} dashboard</h1>
         <p className="mt-2 text-textSecondary">Your account is ready. Dashboard features will be added here.</p>
         <dl className="mt-8 grid gap-4 rounded-xl border border-border bg-background p-5 sm:grid-cols-2">

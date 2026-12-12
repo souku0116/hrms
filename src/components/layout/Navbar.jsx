@@ -7,7 +7,7 @@ import { focusRing, transition } from "@/components/ui/styles";
 /** Responsive navigation shell with optional transparent-hero and dropdown support. */
 export default function Navbar({
   actions,
-  brand = "WorkSync",
+  brand = "EmptyFill",
   brandHref = "/",
   className,
   links = [],

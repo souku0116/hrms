@@ -4,7 +4,7 @@ import Paragraph from "@/components/ui/Paragraph";
 import { focusRing } from "@/components/ui/styles";
 
 /** Multi-column product footer driven by supplied navigation groups and legal content. */
-export default function Footer({ brand = "WorkSync", className, legal, linkGroups = [], tagline }) {
+export default function Footer({ brand = "EmptyFill", className, legal, linkGroups = [], tagline }) {
   return (
     <footer
       className={cn(

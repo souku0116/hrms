@@ -25,7 +25,7 @@ import {
   Services,
   Statistics,
   Testimonials,
-  WhyWorkSync,
+  WhyEmptyFill,
 } from "@/components/sections";
 import { Button, Card, FeatureCard, Heading, IconWrapper, Paragraph } from "@/components/ui";
 import { homepageContent } from "@/constants/homepageContent";
@@ -58,12 +58,12 @@ const services = withIcons(homepageContent.services.items);
 const industries = withIcons(homepageContent.industries.items);
 const trustItems = withIcons(homepageContent.trust.items);
 const technologyItems = withIcons(homepageContent.technology.items);
-const whyWorkSync = withIcons(homepageContent.whyWorkSync.items);
+const whyEmptyFill = withIcons(homepageContent.whyEmptyFill.items);
 
 const eyebrowClassName =
   "mb-[var(--ws-spacing-8)] text-[length:var(--ws-typography-small-font-size)] font-[var(--ws-typography-font-weight-semibold)] text-[var(--ws-colors-primary-blue)]";
 
-/** WorkSync marketing homepage assembled exclusively from the shared design system. */
+/** EmptyFill marketing homepage assembled exclusively from the shared design system. */
 export default function Home() {
   const {
     faq,
@@ -78,7 +78,7 @@ export default function Home() {
     technology,
     testimonials,
     trust,
-    whyWorkSync: whyWorkSyncContent,
+    whyEmptyFill: whyEmptyFillContent,
   } = homepageContent;
 
   return (
@@ -178,14 +178,14 @@ export default function Home() {
       </div>
 
       <div id="why-worksync">
-        <WhyWorkSync
-          description={whyWorkSyncContent.description}
-          features={whyWorkSync}
-          title={whyWorkSyncContent.headline}
+        <WhyEmptyFill
+          description={whyEmptyFillContent.description}
+          features={whyEmptyFill}
+          title={whyEmptyFillContent.headline}
         />
         <SectionLayout className="pt-[var(--ws-spacing-0)]" spacing="sm">
-          <Button href={whyWorkSyncContent.primaryCta.href} variant="outline">
-            {whyWorkSyncContent.primaryCta.label}
+          <Button href={whyEmptyFillContent.primaryCta.href} variant="outline">
+            {whyEmptyFillContent.primaryCta.label}
           </Button>
         </SectionLayout>
       </div>

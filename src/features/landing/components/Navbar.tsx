@@ -3,6 +3,7 @@ import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui";
+import emptyFillLogo from "@/assets/images/logos/emptyfill-logo.png";
 
 interface NavbarProps {
   links: { href: string; label: string }[];
@@ -65,18 +66,13 @@ export default function Navbar({ links }: NavbarProps) {
       >
         <a
           href="#top"
-          className="flex items-center gap-2 font-heading text-xl font-bold tracking-tight text-[var(--ws-colors-text-primary)]"
+          className="flex items-center font-heading text-xl font-bold tracking-tight text-[var(--ws-colors-text-primary)]"
           onClick={(e) => {
             e.preventDefault();
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[var(--ws-colors-primary-blue)] text-[var(--ws-colors-background)]">
-            W
-          </span>
-          <span>
-            WorkSync <span className="text-[var(--ws-colors-primary-blue)]">HR</span>
-          </span>
+          <img src={emptyFillLogo} alt="EmptyFill — Fill Every Gap" className="h-11 w-auto object-contain sm:h-12" />
         </a>
 
         <div className="hidden items-center gap-1 lg:flex">

@@ -97,7 +97,7 @@ export default function SuperadminProfile() {
       {/* Header */}
       <div className="flex flex-col gap-1">
         <div className="flex items-center gap-2 text-xs text-textSecondary">
-          <span>WorkSync Platform</span>
+          <span>EmptyFill Platform</span>
           <span>/</span>
           <span className="font-semibold text-primary">Account Profile</span>
         </div>

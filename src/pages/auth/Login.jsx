@@ -11,7 +11,7 @@ const roleOptions = [
     id: "superadmin",
     label: "Superadmin",
     icon: Shield,
-    description: "Manage the WorkSync platform",
+    description: "Manage the EmptyFill platform",
   },
   {
     id: "admin",
@@ -168,7 +168,7 @@ export default function Login() {
       {/* Left side - Branding (desktop only) */}
       <div className="hidden lg:flex flex-col justify-between bg-surface p-12 border-r">
         <div>
-          <h1 className="text-4xl font-bold text-textPrimary mb-4">WorkSync</h1>
+          <h1 className="text-4xl font-bold text-textPrimary mb-4">EmptyFill</h1>
           <p className="text-textSecondary text-lg mb-8">
             Enterprise HRMS platform for modern workforce management
           </p>
@@ -212,13 +212,13 @@ export default function Login() {
         <div className="w-full max-w-sm space-y-8">
           {/* Mobile logo */}
           <div className="lg:hidden">
-            <h1 className="text-3xl font-bold text-textPrimary">WorkSync</h1>
+            <h1 className="text-3xl font-bold text-textPrimary">EmptyFill</h1>
           </div>
 
           {/* Form header */}
           <div className="space-y-2">
             <h2 className="text-3xl font-bold text-textPrimary">Welcome back</h2>
-            <p className="text-textSecondary">Sign in to your WorkSync account</p>
+            <p className="text-textSecondary">Sign in to your EmptyFill account</p>
           </div>
 
           <form onSubmit={handleSubmit} className="space-y-6">

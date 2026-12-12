@@ -65,7 +65,7 @@ export function SuperadminSidebar({ isOpen, onClose }) {
     >
       {/* Logo */}
       <div className="flex h-16 items-center justify-between border-b px-6">
-        <span className="font-semibold text-lg text-primary">WorkSync</span>
+        <span className="font-semibold text-lg text-primary">EmptyFill</span>
         <button
           onClick={onClose}
           className="md:hidden inline-flex items-center justify-center h-9 w-9 rounded-md text-muted hover:bg-surface focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-primary"

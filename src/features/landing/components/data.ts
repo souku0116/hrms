@@ -216,7 +216,7 @@ export const testimonials = [
     name: "Sarah Chen",
     role: "VP of People · Northwind",
     quote:
-      "WorkSync cut our time-to-hire by 40%. The AI matching is uncannily accurate and the dashboard is a dream to use.",
+      "EmptyFill cut our time-to-hire by 40%. The AI matching is uncannily accurate and the dashboard is a dream to use.",
     initials: "SC",
     rating: 5,
   },
@@ -232,7 +232,7 @@ export const testimonials = [
     name: "Priya Sharma",
     role: "HR Director · Orbit",
     quote:
-      "The automation freed our team from spreadsheet hell. WorkSync feels like a product built for how modern HR actually works.",
+      "The automation freed our team from spreadsheet hell. EmptyFill feels like a product built for how modern HR actually works.",
     initials: "PS",
     rating: 5,
   },

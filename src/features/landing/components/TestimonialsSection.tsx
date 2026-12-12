@@ -22,7 +22,7 @@ export default function TestimonialsSection() {
         <SectionHeading
           eyebrow="Customers"
           title="Loved by HR teams everywhere"
-          description="Hear from the people who run HR on WorkSync every day."
+          description="Hear from the people who run HR on EmptyFill every day."
         />
 
         <div className="relative mx-auto mt-16 max-w-3xl">

@@ -40,7 +40,7 @@ export default function HeroSection() {
           <motion.div variants={fadeUp}>
             <Badge className="gap-1.5 border border-[var(--ws-colors-primary-blue)]/20 bg-[var(--ws-colors-primary-blue)]/5 px-3 py-1.5 text-[var(--ws-colors-primary-blue)]">
               <Sparkles className="h-3.5 w-3.5" />
-              AI Powered HR Platform for Modern Businesses
+              Complete workforce intelligence
             </Badge>
           </motion.div>
 
@@ -48,15 +48,15 @@ export default function HeroSection() {
             variants={fadeUp}
             className="mt-6 font-heading text-4xl font-bold leading-[1.1] tracking-tight text-[var(--ws-colors-text-primary)] sm:text-5xl lg:text-6xl"
           >
-            Run HR with <span className="text-gradient">AI precision</span> and human clarity
+            Fill every gap in work with <span className="text-gradient">people, process and AI</span>
           </motion.h1>
 
           <motion.p
             variants={fadeUp}
             className="mt-6 max-w-xl text-lg leading-relaxed text-[var(--ws-colors-text-secondary)]"
           >
-            WorkSync is the AI-powered HR platform that unifies recruitment, payroll, attendance and
-            performance — so your team can focus on people, not paperwork.
+            EmptyFill connects recruitment, staffing and HR operations to help your team move from
+            workforce gaps to confident, coordinated work — from talent to technology.
           </motion.p>
 
           <motion.div variants={fadeUp} className="mt-8 flex flex-wrap items-center gap-3">

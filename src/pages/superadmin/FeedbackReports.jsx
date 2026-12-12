@@ -51,7 +51,7 @@ function createMarkdown(reports) {
   );
 
   return [
-    "# WorkSync user feedback reports",
+    "# EmptyFill user feedback reports",
     "",
     `Exported: ${new Date().toISOString()}`,
     `Total reports: ${reports.length}`,
@@ -125,7 +125,7 @@ export default function FeedbackReports() {
     <div className="space-y-6 p-6 md:p-8">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="mb-1 text-xs text-textSecondary">WorkSync Platform / Feedback</p>
+          <p className="mb-1 text-xs text-textSecondary">EmptyFill Platform / Feedback</p>
           <h1 className="text-3xl font-bold tracking-tight text-textPrimary">Feedback reports</h1>
           <p className="mt-1 text-sm text-textSecondary">
             Review recent submissions and export the complete feedback history as a Copilot-ready

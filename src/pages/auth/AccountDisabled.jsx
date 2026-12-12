@@ -21,7 +21,7 @@ export default function AccountDisabled() {
           <div className="space-y-2">
             <h1 className="text-3xl font-bold text-textPrimary">Account unavailable</h1>
             <p className="text-textSecondary">
-              Your WorkSync account is currently inactive or suspended. Please contact your
+              Your EmptyFill account is currently inactive or suspended. Please contact your
               administrator.
             </p>
           </div>

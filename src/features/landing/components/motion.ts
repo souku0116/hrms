@@ -1,6 +1,6 @@
 import type { Variants } from "framer-motion";
 
-/** Shared motion variants for the WorkSync landing page. */
+/** Shared motion variants for the EmptyFill landing page. */
 export const fadeUp: Variants = {
   hidden: { opacity: 0, y: 24 },
   visible: (i: number = 0) => ({

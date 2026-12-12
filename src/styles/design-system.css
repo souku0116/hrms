@@ -39,16 +39,16 @@
 
   .animated-gradient {
     background:
-      radial-gradient(at 20% 20%, rgba(37, 99, 235, 0.18) 0px, transparent 50%),
-      radial-gradient(at 80% 0%, rgba(139, 92, 246, 0.14) 0px, transparent 50%),
-      radial-gradient(at 60% 60%, rgba(16, 185, 129, 0.1) 0px, transparent 50%);
+      radial-gradient(at 20% 20%, rgba(112, 40, 232, 0.2) 0px, transparent 50%),
+      radial-gradient(at 80% 0%, rgba(8, 205, 228, 0.16) 0px, transparent 50%),
+      radial-gradient(at 60% 60%, rgba(17, 23, 45, 0.08) 0px, transparent 50%);
     background-size: 100% 100%;
   }
 
   .grid-pattern {
     background-image:
-      linear-gradient(rgba(37, 99, 235, 0.06) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(37, 99, 235, 0.06) 1px, transparent 1px);
+      linear-gradient(rgba(112, 40, 232, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(8, 205, 228, 0.06) 1px, transparent 1px);
     background-size: 56px 56px;
   }
 

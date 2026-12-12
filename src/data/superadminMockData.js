@@ -178,7 +178,7 @@ export const mockAuditLogs = [
     id: "log-007",
     action: "SETTINGS_CHANGED",
     actor: "System Admin",
-    organization: "WorkSync",
+    organization: "EmptyFill",
     entity: "Settings",
     timestamp: "2024-08-06 08:45",
     details: "Platform settings updated",
@@ -321,7 +321,7 @@ export const mockOrganizationDetail = {
 
 export const mockSettings = {
   general: {
-    platformName: "WorkSync",
+    platformName: "EmptyFill",
     supportEmail: "support@worksync.com",
     maintenanceMode: false,
   },

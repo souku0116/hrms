@@ -12,7 +12,7 @@ export default function AIRecruitmentSection() {
         <SectionHeading
           eyebrow="AI Recruitment"
           title="From resume to offer, fully automated"
-          description="Watch how WorkSync's AI engine drives every step of the hiring lifecycle — cutting time-to-hire and removing guesswork."
+          description="Watch how EmptyFill's AI engine drives every step of the hiring lifecycle — cutting time-to-hire and removing guesswork."
         />
 
         <motion.div
