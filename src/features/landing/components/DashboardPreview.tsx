@@ -292,7 +292,7 @@ function DashboardPreview({ variant = "overview", className }: DashboardPreviewP
         <span className="h-2.5 w-2.5 rounded-full bg-[var(--ws-colors-warning)]/70" />
         <span className="h-2.5 w-2.5 rounded-full bg-[var(--ws-colors-success)]/70" />
         <div className="ml-3 flex-1 rounded-md bg-white px-3 py-1 text-[10px] text-[var(--ws-colors-muted)]">
-          app.worksync.com/dashboard
+          app.emptyfill.com/dashboard
         </div>
       </div>
 

@@ -2,6 +2,7 @@ import * as React from "react";
 import { Outlet } from "react-router-dom";
 import { motion } from "framer-motion";
 import { pageTransition } from "../animations/page";
+import emptyFillLogo from "../assets/images/logos/emptyfill-logo.png";
 
 export function DashboardLayout() {
   return (
@@ -9,7 +10,7 @@ export function DashboardLayout() {
       {/* Sidebar will go here */}
       <aside className="hidden w-64 flex-col border-r bg-card md:flex">
         <div className="flex h-16 items-center border-b px-6">
-          <span className="font-heading text-lg font-bold text-primary">WorkSync HR</span>
+          <img src={emptyFillLogo} alt="EmptyFill" className="h-10 w-auto" />
         </div>
         <div className="flex-1 overflow-auto py-4">{/* Navigation Links */}</div>
       </aside>
@@ -18,7 +19,7 @@ export function DashboardLayout() {
         <header className="flex h-16 items-center justify-between border-b bg-card px-6">
           <div className="flex items-center md:hidden">
             {/* Mobile Menu Toggle */}
-            <span className="font-heading text-lg font-bold text-primary">WorkSync HR</span>
+            <img src={emptyFillLogo} alt="EmptyFill" className="h-10 w-auto" />
           </div>
           <div className="flex items-center space-x-4">{/* User Profile / Notifications */}</div>
         </header>

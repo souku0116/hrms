@@ -18,9 +18,9 @@ export default function Settings() {
   const { user } = useAuth();
   const [activeTab, setActiveTab] = useState("general");
   const [form, setForm] = useState({
-    platform_name: "WorkSync HR",
+    platform_name: "EmptyFill",
     support_email: "support@worksync.io",
-    welcome_message: "Welcome to WorkSync - Workforce & Talent Hub",
+    welcome_message: "Welcome to EmptyFill - Workforce & Talent Hub",
     default_timezone: "UTC",
     session_timeout_minutes: "60",
     enforce_drive_links: true,
@@ -75,7 +75,7 @@ export default function Settings() {
       {/* Header */}
       <div className="flex flex-col gap-1">
         <div className="flex items-center gap-2 text-xs text-textSecondary">
-          <span>WorkSync Platform</span>
+          <span>EmptyFill Platform</span>
           <span>/</span>
           <span className="font-semibold text-primary">Settings</span>
         </div>
@@ -341,7 +341,7 @@ export default function Settings() {
                 <div className="rounded-xl border border-border bg-surface/50 p-4">
                   <p className="text-textSecondary">Application Version</p>
                   <p className="mt-1 text-sm font-bold text-textPrimary font-mono">
-                    v0.1.0-release (WorkSync HR)
+                    v0.1.0-release (EmptyFill)
                   </p>
                 </div>
 

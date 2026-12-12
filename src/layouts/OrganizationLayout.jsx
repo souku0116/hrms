@@ -12,6 +12,7 @@ import Button from "@/components/ui/Button";
 import FeedbackReportButton from "@/components/common/FeedbackReportButton";
 import { useAuth } from "@/context/AuthContext";
 import { ROUTES } from "@/routes/routeConstants";
+import emptyFillLogo from "@/assets/images/logos/emptyfill-logo.png";
 
 export default function OrganizationLayout() {
   const { role, profile, user, signOut } = useAuth();
@@ -54,8 +55,8 @@ export default function OrganizationLayout() {
     .trim();
   const displayOrgName =
     cleanedOrg.toLowerCase() === "worksynchr" || cleanedOrg.toLowerCase() === "worksync hr"
-      ? "WorkSync HR"
-      : cleanedOrg || "WorkSync HR";
+      ? "EmptyFill"
+      : cleanedOrg || "EmptyFill";
 
   return (
     <div className="min-h-screen bg-background">
@@ -66,10 +67,7 @@ export default function OrganizationLayout() {
               className="flex items-center gap-2 font-heading text-lg font-bold text-primary hover:opacity-90 transition-opacity"
               to={overviewPath}
             >
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-sm font-black text-white shadow-xs">
-                W
-              </span>
-              <span>WorkSync</span>
+              <img src={emptyFillLogo} alt="EmptyFill" className="h-10 w-auto" />
             </Link>
             <span className="h-4 w-px bg-border hidden sm:inline" />
             <div className="hidden sm:flex items-center gap-2">

@@ -18,7 +18,7 @@ export default function LoginError() {
           <div className="space-y-2">
             <h1 className="text-3xl font-bold text-textPrimary">Account profile unavailable</h1>
             <p className="text-textSecondary">
-              Your sign-in succeeded, but WorkSync could not load your account profile. Please ask
+              Your sign-in succeeded, but EmptyFill could not load your account profile. Please ask
               your administrator to check the profile setup and try again.
             </p>
           </div>

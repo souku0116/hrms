@@ -29,14 +29,11 @@ export default function Footer() {
           {/* Brand + newsletter */}
           <div>
             <a href="#top" className="flex items-center gap-2 font-heading text-xl font-bold">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-white text-[var(--ws-colors-primary-blue)]">
-                W
-              </span>
-              WorkSync <span className="text-white/60">HR</span>
+              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-violet-600 to-cyan-400 text-lg font-black text-white">E</span>
+              Empty<span className="bg-gradient-to-r from-violet-400 to-cyan-300 bg-clip-text text-transparent">Fill</span>
             </a>
             <p className="mt-4 text-sm text-white/60">
-              The AI-powered HR platform for modern businesses. One connected system for
-              recruitment, payroll, attendance and performance.
+              Filling every gap in work. From talent to technology, we bridge people, process and AI.
             </p>
 
             <form className="mt-6" onSubmit={handleSubscribe}>
@@ -91,7 +88,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-8 sm:flex-row">
           <p className="text-sm text-white/50">
-            © {new Date().getFullYear()} WorkSync HR. All rights reserved.
+            © {new Date().getFullYear()} EmptyFill. All rights reserved.
           </p>
           <div className="flex items-center gap-3">
             {socials.map(({ icon: Icon, label, href }) => (

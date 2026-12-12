@@ -101,8 +101,8 @@ export default function RecruiterDashboard() {
     .trim();
   const orgName =
     cleanedOrg.toLowerCase() === "worksynchr" || cleanedOrg.toLowerCase() === "worksync hr"
-      ? "WorkSync HR"
-      : cleanedOrg || "WorkSync HR";
+      ? "EmptyFill"
+      : cleanedOrg || "EmptyFill";
 
   const handleCloseCandidateModal = useCallback(() => {
     setCandidateModalOpen(false);

@@ -2,6 +2,7 @@ import * as React from "react";
 import { Outlet, Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { pageTransition } from "../animations/page";
+import emptyFillLogo from "../assets/images/logos/emptyfill-logo.png";
 
 export function AuthLayout() {
   return (
@@ -15,8 +16,9 @@ export function AuthLayout() {
           variants={pageTransition}
         >
           <div className="mb-8">
-            <Link to="/" className="font-heading text-2xl font-bold text-primary">
-              WorkSync HR
+            <Link to="/" className="inline-flex flex-col items-start text-primary">
+              <img src={emptyFillLogo} alt="EmptyFill" className="h-12 w-auto" />
+              <span className="ml-1 text-[10px] font-medium tracking-[0.28em] text-textSecondary">FILL EVERY GAP</span>
             </Link>
           </div>
           <Outlet />
@@ -27,10 +29,9 @@ export function AuthLayout() {
           {/* Decorative elements or images can go here */}
           <div className="flex h-full items-center justify-center p-12">
             <div className="glass-dark rounded-2xl p-10 max-w-lg text-white">
-              <h2 className="text-3xl font-bold font-heading mb-4">Empower Your Global Team</h2>
+              <h2 className="text-3xl font-bold font-heading mb-4">From talent to technology</h2>
               <p className="text-lg text-white/80 text-balance">
-                The all-in-one platform to hire, pay, and manage your workforce anywhere in the
-                world.
+                Bridging people, process and AI. Complete workforce intelligence, where workforce gaps disappear.
               </p>
             </div>
           </div>

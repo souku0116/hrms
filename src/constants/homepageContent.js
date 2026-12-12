@@ -3,7 +3,7 @@ import { hrmsScreen } from "@/assets/images";
 
 export const homepageContent = {
   navigation: {
-    brand: "WorkSync",
+    brand: "EmptyFill",
     brandHref: "/",
     links: [
       {
@@ -27,9 +27,9 @@ export const homepageContent = {
     eyebrow: "Technology-enabled workforce solutions",
     headline: "Recruitment, staffing and HR support for teams across India.",
     description:
-      "WorkSync helps founders and HR leaders build reliable teams with practical hiring, flexible staffing and HR operations that stay close to people.",
+      "EmptyFill helps founders and HR leaders build reliable teams with practical hiring, flexible staffing and HR operations that stay close to people.",
     primaryCta: { href: "#contact", label: "Plan your workforce" },
-    secondaryCta: { href: "#process", label: "See how WorkSync works" },
+    secondaryCta: { href: "#process", label: "See how EmptyFill works" },
     media: {
       alt: "Workforce planning discussion in a modern workplace",
       aspect: "standard",
@@ -42,7 +42,7 @@ export const homepageContent = {
     eyebrow: "Built for accountable workforce decisions",
     headline: "Clear operating support, from the first brief onward.",
     description:
-      "WorkSync brings structured delivery, PAN India workforce context and human support to the decisions that shape a team.",
+      "EmptyFill brings structured delivery, PAN India workforce context and human support to the decisions that shape a team.",
     items: [
       {
         description:
@@ -66,7 +66,7 @@ export const homepageContent = {
   },
   services: {
     description:
-      "Choose focused support for hiring, staffing or day-to-day HR operations. WorkSync can work alongside your existing team or help establish a more dependable operating rhythm.",
+      "Choose focused support for hiring, staffing or day-to-day HR operations. EmptyFill can work alongside your existing team or help establish a more dependable operating rhythm.",
     eyebrow: "What we do",
     headline: "Workforce support that meets the work where it is.",
     primaryCta: { href: "#contact", label: "Explore our services" },
@@ -93,7 +93,7 @@ export const homepageContent = {
   },
   industries: {
     description:
-      "WorkSync adapts recruitment, staffing and HR support to the pace, roles and operating realities of each business.",
+      "EmptyFill adapts recruitment, staffing and HR support to the pace, roles and operating realities of each business.",
     eyebrow: "Built around operating context",
     headline: "Different industries need different workforce rhythms.",
     primaryCta: { href: "#contact", label: "Discuss your industry needs" },
@@ -124,10 +124,10 @@ export const homepageContent = {
       },
     ],
   },
-  whyWorkSync: {
+  whyEmptyFill: {
     description:
-      "WorkSync combines local delivery, accountable processes and technology that keeps the next step visible to the people doing the work.",
-    eyebrow: "Why teams choose WorkSync",
+      "EmptyFill combines local delivery, accountable processes and technology that keeps the next step visible to the people doing the work.",
+    eyebrow: "Why teams choose EmptyFill",
     headline: "A clearer way to run the people side of growth.",
     primaryCta: { href: "#contact", label: "Talk through your workforce plan" },
     items: [
@@ -158,7 +158,7 @@ export const homepageContent = {
   },
   process: {
     description:
-      "WorkSync begins with the operating context, then builds a clear plan for delivery, ownership and feedback.",
+      "EmptyFill begins with the operating context, then builds a clear plan for delivery, ownership and feedback.",
     eyebrow: "How we work",
     headline: "A workforce process that starts with the real requirement.",
     primaryCta: { href: "#contact", label: "Start with a workforce brief" },
@@ -191,13 +191,13 @@ export const homepageContent = {
   },
   technology: {
     description:
-      "WorkSync is building a connected foundation for recruitment, staffing and HR operations so teams can move from handoffs to shared context.",
-    eyebrow: "Where WorkSync is going",
+      "EmptyFill is building a connected foundation for recruitment, staffing and HR operations so teams can move from handoffs to shared context.",
+    eyebrow: "Where EmptyFill is going",
     headline: "HR technology should make work easier to run, not harder to explain.",
     primaryCta: { href: "#contact", label: "Discuss your operating model" },
     secondaryCta: { href: "#services", label: "Explore workforce support" },
     media: {
-      alt: "WorkSync platform dashboard preview",
+      alt: "EmptyFill platform dashboard preview",
       aspect: "standard",
       assetPath: "src/assets/images/dashboard/hrmsScreen.png",
       fallbackLabel: "Dashboard Preview",
@@ -226,7 +226,7 @@ export const homepageContent = {
   },
   statistics: {
     description:
-      "These capability highlights show the areas WorkSync brings together. Verified performance metrics can replace them when approved.",
+      "These capability highlights show the areas EmptyFill brings together. Verified performance metrics can replace them when approved.",
     eyebrow: "Capability highlights",
     headline: "A connected view of workforce support.",
     items: [
@@ -265,32 +265,32 @@ export const homepageContent = {
   },
   faq: {
     description:
-      "These answers stay practical and aligned with the services WorkSync is ready to deliver.",
+      "These answers stay practical and aligned with the services EmptyFill is ready to deliver.",
     eyebrow: "Questions, answered clearly",
     headline: "What HR leaders usually ask before we begin.",
-    primaryCta: { href: "#contact", label: "Talk to WorkSync" },
+    primaryCta: { href: "#contact", label: "Talk to EmptyFill" },
     items: [
       {
         content:
-          "WorkSync supports recruitment, staffing and HR operations. The right starting point depends on the roles, locations, timelines and internal capability involved.",
+          "EmptyFill supports recruitment, staffing and HR operations. The right starting point depends on the roles, locations, timelines and internal capability involved.",
         id: "workforce-needs",
-        title: "Which workforce needs does WorkSync support?",
+        title: "Which workforce needs does EmptyFill support?",
       },
       {
         content:
-          "WorkSync is designed for PAN India workforce needs. Engagement planning confirms the locations, operating context and support model required for each business.",
+          "EmptyFill is designed for PAN India workforce needs. Engagement planning confirms the locations, operating context and support model required for each business.",
         id: "multi-location",
-        title: "Can WorkSync support teams across multiple Indian locations?",
+        title: "Can EmptyFill support teams across multiple Indian locations?",
       },
       {
         content:
-          "HR as a Service can help when a business needs more consistent HR operations without immediately building a broad in-house function. WorkSync begins by understanding the processes and employee touchpoints already in place.",
+          "HR as a Service can help when a business needs more consistent HR operations without immediately building a broad in-house function. EmptyFill begins by understanding the processes and employee touchpoints already in place.",
         id: "hr-as-a-service",
         title: "When should we consider HR as a Service?",
       },
       {
         content:
-          "The first conversation covers the workforce requirement, operating constraints, decision-makers and the outcome the business needs to move toward. From there, WorkSync proposes a practical delivery plan.",
+          "The first conversation covers the workforce requirement, operating constraints, decision-makers and the outcome the business needs to move toward. From there, EmptyFill proposes a practical delivery plan.",
         id: "new-engagement",
         title: "How does a new engagement begin?",
       },
@@ -298,7 +298,7 @@ export const homepageContent = {
         content:
           "Technology helps keep information, handoffs and next steps easier to follow. It supports human judgement rather than replacing the conversations that matter in hiring and people operations.",
         id: "technology",
-        title: "How does technology fit into the WorkSync approach?",
+        title: "How does technology fit into the EmptyFill approach?",
       },
     ],
   },
@@ -311,8 +311,8 @@ export const homepageContent = {
     secondaryCta: { href: "#services", label: "View our services" },
   },
   footer: {
-    brand: "WorkSync",
-    legal: "WorkSync. All rights reserved.",
+    brand: "EmptyFill",
+    legal: "EmptyFill. All rights reserved.",
     linkGroups: [
       {
         links: [
@@ -326,7 +326,7 @@ export const homepageContent = {
           { href: "#industries", label: "Industries" },
           { href: "#process", label: "How We Work" },
         ],
-        title: "WorkSync",
+        title: "EmptyFill",
       },
       {
         links: [{ href: "#contact", label: "Contact" }],

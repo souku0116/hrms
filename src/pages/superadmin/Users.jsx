@@ -153,7 +153,7 @@ export default function Users() {
     <div className="space-y-7 p-6 md:p-8">
       <header className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-primary">WorkSync Platform / Users</p>
+          <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-primary">EmptyFill Platform / Users</p>
           <h1 className="text-3xl font-bold tracking-tight text-textPrimary">User Directory</h1>
           <p className="mt-1 text-sm text-textSecondary">View account details and manage platform roles, organization access, and status.</p>
         </div>

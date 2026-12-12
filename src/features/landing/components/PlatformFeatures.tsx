@@ -27,7 +27,7 @@ export default function PlatformFeatures() {
         <SectionHeading
           eyebrow="Platform"
           title="One connected platform for the entire employee lifecycle"
-          description="Explore how each WorkSync module turns scattered HR work into a single, intelligent workflow."
+          description="Explore how each EmptyFill module turns scattered HR work into a single, intelligent workflow."
         />
 
         <div className="mt-16 grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]">

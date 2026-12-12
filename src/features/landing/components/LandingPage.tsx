@@ -19,7 +19,7 @@ const LazyTestimonials = lazy(() =>
   import("./TestimonialsSection").then((m) => ({ default: m.default })),
 );
 
-/** Composes the full WorkSync HR landing page from isolated, reusable sections. */
+/** Composes the full EmptyFill landing page from isolated, reusable sections. */
 export default function LandingPage() {
   return (
     <div className="flex min-h-screen flex-col bg-[var(--ws-colors-background)]">

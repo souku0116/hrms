@@ -3,7 +3,7 @@ import { growthTimeline } from "./data";
 import { fadeUp, staggerContainer } from "./motion";
 import SectionHeading from "./SectionHeading";
 
-/** Growth timeline showing how WorkSync scales with your business. */
+/** Growth timeline showing how EmptyFill scales with your business. */
 export default function GrowthSection() {
   return (
     <section id="growth" className="relative bg-[var(--ws-colors-surface)] py-24">

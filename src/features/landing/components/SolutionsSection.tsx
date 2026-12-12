@@ -12,7 +12,7 @@ export default function SolutionsSection() {
         <SectionHeading
           eyebrow="Solutions"
           title="Everything your HR team needs in one platform"
-          description="From first requisition to final payroll, WorkSync automates the entire employee lifecycle so your team can focus on what matters — people."
+          description="From first requisition to final payroll, EmptyFill automates the entire employee lifecycle so your team can focus on what matters — people."
         />
 
         <motion.div

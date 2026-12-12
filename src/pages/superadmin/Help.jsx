@@ -12,7 +12,7 @@ const FAQ_ITEMS = [
   {
     question: "How does organization onboarding and invitation work?",
     answer:
-      "When a superadmin creates an organization from the Organizations page, WorkSync generates the organization record and dispatches a Supabase Auth invitation to the provided administrator email. Once the administrator accepts and sets their password, they gain access to configure departments, locations, and invite recruiters.",
+      "When a superadmin creates an organization from the Organizations page, EmptyFill generates the organization record and dispatches a Supabase Auth invitation to the provided administrator email. Once the administrator accepts and sets their password, they gain access to configure departments, locations, and invite recruiters.",
   },
   {
     question: "What are the differences between Admin and Recruiter roles?",
@@ -27,7 +27,7 @@ const FAQ_ITEMS = [
   {
     question: "How is tenant data isolated across organizations?",
     answer:
-      "WorkSync uses multi-tenant Row Level Security (RLS) in Supabase. Every requisition, candidate profile, department, and location is strictly keyed by organization_id. Recruiters and administrators can only view and manage records matching their assigned organization membership.",
+      "EmptyFill uses multi-tenant Row Level Security (RLS) in Supabase. Every requisition, candidate profile, department, and location is strictly keyed by organization_id. Recruiters and administrators can only view and manage records matching their assigned organization membership.",
   },
   {
     question: "Where are resumes stored and who can open them?",
@@ -61,7 +61,7 @@ export default function SuperadminHelp() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <div className="flex items-center gap-2 text-xs text-textSecondary mb-1">
-            <span>WorkSync Platform</span>
+            <span>EmptyFill Platform</span>
             <span>/</span>
             <span className="font-semibold text-primary">Help & Documentation</span>
           </div>
@@ -75,7 +75,7 @@ export default function SuperadminHelp() {
 
         <div className="flex items-center gap-3">
           <a
-            href="mailto:support@worksync.io?subject=WorkSync Platform Support Request"
+            href="mailto:support@worksync.io?subject=EmptyFill Platform Support Request"
             className="inline-flex items-center gap-1.5 rounded-xl bg-primary px-4 py-2.5 text-xs font-semibold text-white shadow-xs hover:bg-primary/90 transition-all"
           >
             <Mail className="h-4 w-4" />

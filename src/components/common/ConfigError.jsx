@@ -18,7 +18,7 @@ export default function ConfigError() {
     <div className="flex min-h-screen items-center justify-center bg-slate-50 px-6 py-12">
       <div className="w-full max-w-xl rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
         <p className="text-sm font-semibold uppercase tracking-wide text-blue-600">Configuration required</p>
-        <h1 className="mt-2 text-2xl font-bold text-slate-900">WorkSync HR cannot start yet</h1>
+        <h1 className="mt-2 text-2xl font-bold text-slate-900">EmptyFill HR cannot start yet</h1>
         <p className="mt-3 text-slate-600">
           The app builds, but required Supabase settings were not available when this deployment was
           created.

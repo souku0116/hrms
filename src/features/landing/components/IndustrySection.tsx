@@ -3,7 +3,7 @@ import { industries } from "./data";
 import { fadeUp, staggerContainer } from "./motion";
 import SectionHeading from "./SectionHeading";
 
-/** Grid of industry verticals served by WorkSync. */
+/** Grid of industry verticals served by EmptyFill. */
 export default function IndustrySection() {
   return (
     <section id="industries" className="relative bg-[var(--ws-colors-surface)] py-24">
@@ -11,7 +11,7 @@ export default function IndustrySection() {
         <SectionHeading
           eyebrow="Industries"
           title="Built for the way your industry works"
-          description="WorkSync adapts to the pace, compliance needs and workforce rhythm of every vertical — no matter how complex."
+          description="EmptyFill adapts to the pace, compliance needs and workforce rhythm of every vertical — no matter how complex."
         />
 
         <motion.div

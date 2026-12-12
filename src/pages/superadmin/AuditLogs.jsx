@@ -123,7 +123,7 @@ export default function AuditLogs() {
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <div className="flex items-center gap-2 text-xs text-textSecondary mb-1">
-            <span>WorkSync Platform</span>
+            <span>EmptyFill Platform</span>
             <span>/</span>
             <span className="font-semibold text-primary">Audit Logs</span>
           </div>

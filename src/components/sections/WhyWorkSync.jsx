@@ -4,7 +4,7 @@ import Paragraph from "@/components/ui/Paragraph";
 import SectionLayout from "@/components/layout/SectionLayout";
 
 /** Benefits grid for communicating differentiated platform or service value. */
-export default function WhyWorkSync({ description, features = [], title }) {
+export default function WhyEmptyFill({ description, features = [], title }) {
   return (
     <SectionLayout spacing="lg">
       <div className="max-w-[var(--ws-breakpoints-content-md)]">
